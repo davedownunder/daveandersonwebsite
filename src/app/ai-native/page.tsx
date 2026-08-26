@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import TickRule from "@/components/TickRule";
 import ShopTag from "@/components/ShopTag";
+import SystemsHeatmap from "@/components/SystemsHeatmap";
 import CompressionLedger, {
   type LedgerRow,
 } from "@/components/CompressionLedger";
@@ -812,9 +813,60 @@ export default function AiNativePage() {
       </section>
 
       {/* ── The record ───────────────────────────────────────── */}
+      {/* ── Coverage matrix ─────────────────────────────────── */}
+      <section className="border-b border-rule">
+        <div className="max-w-6xl mx-auto px-6 lg:px-8 py-16 md:py-24">
+          <p className="eyebrow mb-5">08 · Who reaches what</p>
+          <h2 className="font-serif text-4xl md:text-5xl font-light leading-[1.08] tracking-tight text-ink max-w-3xl">
+            The overlap is the team.{" "}
+            <span className="italic text-brass">The gaps are the roles.</span>
+          </h2>
+          <p className="mt-7 text-lg text-ink-soft leading-relaxed max-w-2xl">
+            Two of us, measured the same way, against the same evidence layer.
+            Every cell is a read from a system of record in a working session. If
+            you are trying to work out what an AI-native team actually looks like
+            structurally, this is the diagram I would want to see — not a tool
+            list.
+          </p>
+
+          <SystemsHeatmap />
+
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div>
+              <h3 className="font-serif text-2xl font-normal text-ink">
+                Three systems are genuinely shared
+              </h3>
+              <p className="mt-3 text-base text-ink-soft leading-relaxed">
+                Notion, Slack and Peec come out near-even between us. Those are
+                the ones carrying shared truth — plans, decisions, and how the
+                brand appears in AI search. If a team is going to wire anything
+                in first, it is these.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-serif text-2xl font-normal text-ink">
+                And two are a single point of failure
+              </h3>
+              <p className="mt-3 text-base text-ink-soft leading-relaxed">
+                Analytics and CRM are lopsided — heavily mine, barely theirs,
+                despite equal access. That is not a tooling gap, it is a
+                concentration risk: if I stop, the team loses its read on
+                performance and pipeline. Access was never the hard part.
+              </p>
+            </div>
+          </div>
+
+          <p className="mt-10 text-sm text-ink-muted leading-relaxed max-w-2xl">
+            Browser and preview automation is excluded — it is the majority of
+            all traffic and it is verification, not evidence. One unidentified
+            connector on my side is also excluded rather than guessed at.
+          </p>
+        </div>
+      </section>
+
       <section className="border-b border-rule bg-ink text-kraft">
         <div className="max-w-6xl mx-auto px-6 lg:px-8 py-16 md:py-24">
-          <p className="eyebrow mb-5 !text-brass-soft">08 · The working record</p>
+          <p className="eyebrow mb-5 !text-brass-soft">09 · The working record</p>
           <h2 className="font-serif text-4xl md:text-5xl font-light leading-[1.08] tracking-tight !text-kraft max-w-3xl">
             Nine weeks inside the machine. One person&rsquo;s log.
           </h2>
@@ -878,7 +930,7 @@ export default function AiNativePage() {
       {/* ── Limits ───────────────────────────────────────────── */}
       <section className="border-b border-rule">
         <div className="max-w-6xl mx-auto px-6 lg:px-8 py-16 md:py-24">
-          <p className="eyebrow mb-5">09 · The honest part</p>
+          <p className="eyebrow mb-5">10 · The honest part</p>
           <h2 className="font-serif text-4xl md:text-5xl font-light leading-[1.08] tracking-tight text-ink max-w-3xl">
             What this does not do.
           </h2>
@@ -926,7 +978,7 @@ export default function AiNativePage() {
       {/* ── For leaders ──────────────────────────────────────── */}
       <section className="border-b border-rule bg-kraft-soft">
         <div className="max-w-6xl mx-auto px-6 lg:px-8 py-16 md:py-24">
-          <p className="eyebrow mb-5">10 · If you run a team</p>
+          <p className="eyebrow mb-5">11 · If you run a team</p>
           <h2 className="font-serif text-4xl md:text-5xl font-light leading-[1.08] tracking-tight text-ink max-w-3xl">
             Four changes that did the work.
           </h2>
@@ -977,7 +1029,7 @@ export default function AiNativePage() {
           funded team behind it. */}
       <section className="border-b border-rule bg-kraft-soft">
         <div className="max-w-6xl mx-auto px-6 lg:px-8 py-16 md:py-24">
-          <p className="eyebrow mb-5">11 · Outside the team</p>
+          <p className="eyebrow mb-5">12 · Outside the team</p>
           <h2 className="font-serif text-4xl md:text-5xl font-light leading-[1.08] tracking-tight text-ink max-w-3xl">
             The obvious objection is that this needs a company behind it.{" "}
             <span className="italic text-brass">It does not.</span>
