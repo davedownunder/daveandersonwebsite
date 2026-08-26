@@ -4,7 +4,7 @@
 
 ---
 
-This week I built a complete marketing program in about twenty minutes. A webinar, its landing page, a guide, a blog post — and, at the technical core of it, the top five AI optimisations the whole campaign is about.
+This week I built a complete marketing program inside a single working session, in about an hour. A webinar, its landing page, a guide, a blog post — and, at the technical core of it, the top five AI optimisations the whole campaign is about.
 
 I am not qualified to write those five optimisations. That is the part worth stopping on. Here they are — read them and decide for yourself whether a CMO produced them:
 
@@ -18,7 +18,7 @@ The rest I could have done slowly and badly on my own: the topic, the story arc,
 
 Each of those five carries a savings range in the campaign. I am not reproducing them here: they are directional industry ranges pending measurement against live data, and the campaign's own checklist says replace them before anything ships. Publishing them as fact in a piece arguing for counted numbers would be the failure I describe below.
 
-Conventionally that program is two to three weeks and five people minimum — ideate, write, design, build, and someone to run the schedule keeping the other four in sync — plus the SME who actually sets the timeline. There were no meetings. No planning session. No developer. No creative round. Nobody waiting on an expert. One person, one session, and a set of agents with access to every system that holds our numbers. I was building the webinar slides while writing this.
+Conventionally I would have quoted that program at four to five people over one to two weeks — ideate, write, design, build, and someone to run the schedule keeping the other four in sync — plus the SME who actually sets the timeline. There were no meetings. No planning session. No developer. No creative round. Nobody waiting on an expert. One person, one session, and a set of agents with access to every system that holds our numbers. I was building the webinar slides while writing this.
 
 I want to be precise about what that means, because "AI made me faster" is the most boring sentence in marketing right now and it is not what happened. Speed is the least interesting part. The ceiling moved from *how fast can I produce* to *what do I actually know* — and then that ceiling moved too.
 
@@ -62,7 +62,7 @@ So: you are either excellent with AI, or you are out of a job. I do not know how
 
 Here is what I did not expect, and it is the reason I am not writing a triumphalist piece.
 
-Running this way, I could not tell you exactly how many agents are working on my behalf. Somewhere near a hundred. Not a hundred sessions — a hundred running things, doing work against live systems while I am doing something else.
+Running this way, the honest answer on agent count is that I have to go and look it up. When I did, the session record showed 157 subagent runs against 127 sessions — not a hundred conversations, a hundred and fifty-seven separate running things doing work against live systems while I was doing something else. I did not know that number before I checked, and I could not have told you it within a factor of two.
 
 And the imprecision is the point. This whole piece argues for counted numbers over estimated ones, and I cannot put a firm number on my own agent count. Nobody handed me a budget for it. Nobody approved it. There is no cost centre, no owner of record, no dashboard where a CFO could see what any of it costs or whether it is worth it.
 
@@ -104,8 +104,8 @@ You have six months to find out where.
 | Event registrations +1,450%, all form submissions +382%, demo requests +167% | HubSpot, Q1 monthly average vs Apr–Jul monthly average | Counted |
 | Unique visitors +123%, search impressions +119% | GA4 + Search Console, January vs July | Counted |
 | 2,445 system-of-record reads, 18,995 actions | Session transcripts, **Dave's sessions only** — pulled from one laptop, so they are one operator's log and are labelled that way on the site. Excludes 3,858 browser-verification calls, which are checking not evidence | Counted, single-operator |
-| "Close to a hundred agents" | **NEEDS SOURCE — see below** | Unverified |
-| 20-minute program vs 2–3 weeks / 5 people + an SME | **NEEDS SOURCE — see below** | Dave's account; not yet in the ledger |
+| 157 subagent runs across 127 sessions | Session record, counted 26 Aug 2026 | Counted |
+| One-session program (about an hour) vs 4–5 people over 1–2 weeks | Dave's account. The 20-minute version was withdrawn: it was never instrumented, and the published ledger records the same work at an hour. Conventional side is an estimate and labelled as one | Recollection, not counted |
 
 ### Two figures to nail down before this goes out
 

@@ -18,9 +18,9 @@ export const nativePosts: WPPost[] = [
     featured_image_id: "",
     type: "post",
     excerpt:
-      "A webinar, a landing page, a guide, a blog and the five technical optimisations at the core of it — in twenty minutes, by someone not qualified to write them. Marketing efficiency, measured at 41x.",
+      "A webinar, a landing page, a guide, a blog and the five technical optimisations at the core of it — in a single session, by someone not qualified to write them. Marketing efficiency, measured at 41x.",
     content: `
-<p class="lead">This week I built a complete marketing program in about twenty minutes. A webinar, its landing page, a guide, a blog post &mdash; and, at the technical core of it, the top five AI optimisations the whole thing is about.</p>
+<p class="lead">This week I built a complete marketing program inside a single working session, in about an hour. A webinar, its landing page, a guide, a blog post &mdash; and, at the technical core of it, the top five AI optimisations the whole thing is about.</p>
 
 <p>I am not qualified to write those five optimisations. That is the part worth stopping on.</p>
 
@@ -38,7 +38,7 @@ export const nativePosts: WPPost[] = [
 
 <p>One thing I have left out, deliberately: each of those five carries a savings range in the campaign, and I am not publishing them here. They are directional industry ranges pending measurement against live data, and the campaign's own checklist says replace them before anything ships. Publishing them as fact in a post arguing for counted numbers would be the exact failure I describe further down.</p>
 
-<p>And the campaign is not just those five. It is a recurring twenty-minute series with five episodes mapped, episode one's run of show timed minute by minute, landing page copy and the built page with the form slot marked, a four-email sequence, a blog post, and the slide designs I am building as I write this. Conventionally that is two to three weeks and five people minimum &mdash; ideate, write, design, build, and someone to run the schedule keeping the other four in sync &mdash; plus the SME whose calendar sets the actual timeline. There were no meetings. No planning session. No developer. No creative round. No waiting on an expert. One person, one session, and a set of agents with access to every system that holds our numbers.</p>
+<p>And the campaign is not just those five. It is a recurring twenty-minute series with five episodes mapped, episode one's run of show timed minute by minute, landing page copy and the built page with the form slot marked, a four-email sequence, a blog post, and the slide designs I am building as I write this. Conventionally I would have quoted that at four to five people over one to two weeks &mdash; ideate, write, design, build, and someone to run the schedule keeping the other four in sync &mdash; plus the SME whose calendar sets the actual timeline. There were no meetings. No planning session. No developer. No creative round. No waiting on an expert. One person, one session, and a set of agents with access to every system that holds our numbers.</p>
 
 <p>I want to be precise about what that means, because &ldquo;AI made me faster&rdquo; is the most boring sentence in marketing right now, and it is not what happened. Speed is the least interesting part. The ceiling moved from <em>how fast can I produce</em> to <em>what do I know</em> &mdash; and then that ceiling moved too.</p>
 
@@ -82,7 +82,7 @@ export const nativePosts: WPPost[] = [
 
 <p>Here is what I did not expect, and the reason this is not a triumphalist post.</p>
 
-<p>Running this way, I could not tell you exactly how many agents are working on my behalf. Somewhere near a hundred. Not a hundred sessions &mdash; a hundred running things, doing work against live systems while I am doing something else.</p>
+<p>Running this way, the honest answer on agent count is that I had to go and look it up. The session record shows <strong>157 subagent runs across 127 sessions</strong> &mdash; not a hundred conversations, a hundred and fifty-seven separate running things doing work against live systems while I was doing something else. I did not know that number before I checked, and I could not have told you it within a factor of two.</p>
 
 <p>And the imprecision is the point. This entire post argues for counted numbers over estimated ones, and I cannot put a firm number on my own agent count. Nobody handed me a budget for it. Nobody approved it. There is no cost centre, no owner of record, no dashboard where a CFO could see what any of it costs or whether it is worth it.</p>
 

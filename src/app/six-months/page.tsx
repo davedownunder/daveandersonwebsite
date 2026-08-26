@@ -30,7 +30,7 @@ const MULTIPLE = TOTAL_WAS / TOTAL_NOW;
 const HALVED = TOTAL_WAS / 2 / TOTAL_NOW;
 
 /**
- * What one session produced in about twenty minutes. The technical core is
+ * What one session produced in about an hour. The technical core is
  * listed first deliberately: the artefacts are the easy part, and the five
  * optimisations are the part I am not qualified to write.
  */
@@ -343,9 +343,9 @@ export default function SixMonthsPage() {
       {/* ── Ten minutes ──────────────────────────────────────── */}
       <section className="border-b border-rule bg-kraft-soft">
         <div className="max-w-6xl mx-auto px-6 lg:px-8 py-16 md:py-24">
-          <p className="eyebrow mb-5">03 · What twenty minutes buys</p>
+          <p className="eyebrow mb-5">03 · What one session buys</p>
           <h2 className="font-serif text-4xl md:text-5xl font-light leading-[1.08] tracking-tight text-ink max-w-3xl">
-            A complete marketing program, built in about twenty minutes.
+            A complete marketing program, built in a single session.
           </h2>
           <p className="mt-7 text-lg text-ink-soft leading-relaxed max-w-2xl">
             Not a brief for a program. Not a deck describing one. The program
@@ -566,16 +566,20 @@ export default function SixMonthsPage() {
             <span className="italic text-brass-soft">next cloud bill</span>.
           </h2>
           <p className="mt-7 text-lg text-kraft/75 leading-relaxed max-w-2xl">
-            Running this way, I could not tell you exactly how many agents are
-            working on my behalf. Somewhere near a hundred. Not a hundred
-            sessions &mdash; a hundred running things, doing work against live
-            systems while I am doing something else.
+            Running this way, the honest answer on agent count is that I had
+            to go and look it up. The session record shows{" "}
+            <strong className="font-medium !text-kraft">
+              157 subagent runs across 127 sessions
+            </strong>{" "}
+            &mdash; not a hundred conversations, a hundred and fifty-seven
+            separate running things doing work against live systems while I was
+            doing something else.
           </p>
           <p className="mt-5 text-lg text-kraft/75 leading-relaxed max-w-2xl">
-            And the imprecision is the point. This whole page argues for counted
-            numbers over estimated ones, and I cannot put a firm number on my
-            own agent count. Nobody handed me a budget for it. Nobody approved
-            it.
+            That I had to look it up is the point. I could not have told you it
+            within a factor of two, and this page argues for counted numbers
+            over estimated ones. Nobody handed me a budget for it. Nobody
+            approved it.
           </p>
           <p className="mt-5 text-lg text-kraft/75 leading-relaxed max-w-2xl">
             I run marketing for a company whose entire product is finding the
