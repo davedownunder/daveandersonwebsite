@@ -232,7 +232,6 @@ const systems: UsageRow[] = [
   { label: "Common Room", value: 199, note: "community signal" },
   { label: "Slack", value: 182, note: "decisions and internal data" },
   { label: "Peec", value: 146, note: "AI visibility" },
-  { label: "Webflow", value: 77, note: "legacy surfaces" },
   { label: "G2", value: 45, note: "buyer intent" },
   { label: "Google Drive", value: 42, note: "documents" },
 ];
@@ -290,8 +289,8 @@ const loop = [
   {
     step: "02",
     title: "Ground",
-    body: "The load-bearing step, and the one most teams skip. Fourteen systems are wired into the session, so the agent reaches the billing record rather than a summary of it — then the dataset is frozen before a word is written. An agent that cannot invent a number does not need to be talked out of inventing one.",
-    detail: "Fourteen systems of record",
+    body: "The load-bearing step, and the one most teams skip. Thirteen systems are wired into the session, so the agent reaches the billing record rather than a summary of it — then the dataset is frozen before a word is written. An agent that cannot invent a number does not need to be talked out of inventing one.",
+    detail: "Thirteen systems of record",
   },
   {
     step: "03",
@@ -369,7 +368,7 @@ export default function AiNativePage() {
           </p>
           <p className="mt-5 text-lg text-ink-soft leading-relaxed max-w-2xl">
             Underneath it is one idea. We did not build a content pipeline, we
-            built an evidence layer — fourteen systems of record wired into the
+            built an evidence layer — thirteen systems of record wired into the
             working session — and every output format is a renderer hanging off
             it. Nothing is generated from a prompt and a memory. The numbers get
             fetched, the dataset gets frozen, and only then does anything get
@@ -398,7 +397,7 @@ export default function AiNativePage() {
               { n: "108", l: "merged pull requests to production" },
               { n: "275", l: "commits, from marketing not engineering" },
               { n: "249", l: "live pages, whole site rebuilt" },
-              { n: "14", l: "systems wired in" },
+              { n: "13", l: "systems wired in" },
               { n: "5", l: "people" },
             ].map((s, i) => (
               <div

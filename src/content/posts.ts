@@ -44,7 +44,7 @@ export const nativePosts: WPPost[] = [
 
 <h2>The number</h2>
 
-<p>My team is five people. We have production access to our own website. Since the site repository opened in June we have merged <strong>108 pull requests to production</strong> &mdash; from marketing, not engineering &mdash; across 249 live pages, with sixteen systems of record wired into the working session.</p>
+<p>My team is five people. We have production access to our own website. Since the site repository opened in June we have merged <strong>108 pull requests to production</strong> &mdash; from marketing, not engineering &mdash; across 249 live pages, with thirteen systems of record wired into the working session.</p>
 
 <p>I keep a ledger of the significant work, with the conventional headcount and duration I would have quoted after twenty years of running these functions, set against what it actually took. Six tracked projects. Conventionally: <strong>1,313 person-days</strong>. Actually spent: <strong>31.75</strong>.</p>
 
@@ -58,7 +58,7 @@ export const nativePosts: WPPost[] = [
 
 <p>One more figure, and it is the one I would put first if I were trying to convince a sceptic rather than sell a headline.</p>
 
-<p>Of the 275 commits my marketing team has made to production this year, 103 are mine. <strong>172 belong to Andrew Brown, who runs growth.</strong> He out-commits me by two thirds.</p>
+<p>Of the 275 commits my marketing team has made to production this year, 103 are mine. <strong>172 belong to the colleague who runs growth.</strong> He out-commits me by two thirds.</p>
 
 <p>I could have left that out. It is the most useful fact I have, because it kills the easiest objection to everything above: that this is one enthusiast with an expensive hobby, a CMO with a side project and a flattering spreadsheet. It is not. It is a way of working that transferred to the person sitting next to me, and he is better at it than I am.</p>
 

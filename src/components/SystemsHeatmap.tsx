@@ -27,14 +27,16 @@ const rows: Row[] = [
   { system: "Notion", mine: 349, theirs: 369, answers: "Plans and positioning" },
   { system: "HubSpot", mine: 344, theirs: 8, answers: "Campaigns and contacts" },
   { system: "Common Room", mine: 199, theirs: 64, answers: "Community signal" },
-  { system: "Slack", mine: 182, theirs: 170, answers: "Decisions, internal data" },
+  {
+    system: "Slack + internal bot",
+    mine: 182,
+    theirs: 170,
+    answers: "Decisions, and warehouse reads via our own IP bot",
+  },
   { system: "Peec", mine: 146, theirs: 164, answers: "AI search visibility" },
   { system: "Google Drive", mine: 42, theirs: 68, answers: "Documents" },
-  { system: "Webflow", mine: 77, theirs: 0, answers: "Legacy surfaces" },
   { system: "G2", mine: 45, theirs: 0, answers: "Buyer intent" },
   { system: "ElevenLabs", mine: 13, theirs: 0, answers: "Narration" },
-  { system: "Amplitude", mine: 6, theirs: 0, answers: "Product analytics" },
-  { system: "Granola", mine: 2, theirs: 0, answers: "Meeting record" },
   { system: "Contact search", mine: 0, theirs: 179, answers: "Who is this person" },
   { system: "Email threads", mine: 0, theirs: 83, answers: "What was promised" },
   { system: "Google Ads", mine: 0, theirs: 37, answers: "Paid search" },
@@ -171,7 +173,7 @@ export default function SystemsHeatmap() {
       <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-px bg-rule border border-rule rounded-md overflow-hidden">
         {[
           { n: shared, l: "shared", d: "The common spine. Both of us read these." },
-          { n: mineOnly, l: "only me", d: "Creative and brand tooling." },
+          { n: mineOnly, l: "only me", d: "Buyer intent and narration." },
           { n: theirsOnly, l: "only them", d: "Paid, CRM and outbound." },
         ].map((s) => (
           <div key={s.l} className="bg-paper px-6 py-5">

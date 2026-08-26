@@ -24,7 +24,7 @@ I want to be precise about what that means, because "AI made me faster" is the m
 
 ## The number
 
-My team is five people. We have production access to our own website. Since the site repository opened in June we have merged 108 pull requests to production — from marketing, not engineering — across 249 live pages, with sixteen systems of record wired directly into the working session.
+My team is five people. We have production access to our own website. Since the site repository opened in June we have merged 108 pull requests to production — from marketing, not engineering — across 249 live pages, with thirteen systems of record wired directly into the working session.
 
 I keep a ledger of the big pieces of work, with the conventional headcount and duration I would have quoted for each one after twenty years of running these functions, set against what it actually took. Six tracked projects. Conventionally: 1,313 person-days. Actually spent: 31.75.
 
@@ -38,7 +38,7 @@ There is no version of this arithmetic that lands anywhere near the 10 or 20% ef
 
 One more figure, and it is the one I would put first if I were trying to convince a sceptic rather than sell a headline.
 
-Of the 275 commits my marketing team has made to production this year, 103 are mine. **172 belong to Andrew Brown, who runs growth.** He out-commits me by two thirds.
+Of the 275 commits my marketing team has made to production this year, 103 are mine. **172 belong to the colleague who runs growth.** He out-commits me by two thirds.
 
 I could have left that out. It is the single most useful fact I have, because it kills the easiest objection to everything above: that this is one enthusiast with an expensive hobby, a CMO with a side project and a flattering spreadsheet. It is not. It is a way of working that transferred to the person sitting next to me, and the person sitting next to me is better at it than I am.
 
@@ -97,8 +97,8 @@ You have six months to find out where.
 | Claim | Source | Status |
 |---|---|---|
 | 108 merged pull requests to production | git history, PointFive site repo | Counted |
-| 249 live pages, 275 commits, 16 systems of record wired, 5 people | git history + session records. Systems count is the union across two operators (12 reached by Dave, 4 only by the colleague) and is published as a coverage matrix on the site | Counted |
-| 275 commits split 172 Andrew Brown / 103 Dave | git history, by author | Counted |
+| 249 live pages, 275 commits, 13 systems of record wired, 5 people | git history + session records. Systems count is the union across two operators (9 reached by Dave, 4 only by a colleague) and is published as a coverage matrix on the site | Counted |
+| 275 commits split 172 / 103 between two named marketing accounts | git history, by author. Names withheld at their request; verifiable in the repo | Counted |
 | 1,313 conventional person-days vs 31.75 actual | Compression ledger, `daveanderson.com.au/ai-native` | Conventional column is Dave's estimate and labelled as such; actual column is counted |
 | 41.4× / 4,035%; 20.7× at half the estimates | Arithmetic on the above | Derived — method published |
 | Event registrations +1,450%, all form submissions +382%, demo requests +167% | HubSpot, Q1 monthly average vs Apr–Jul monthly average | Counted |
