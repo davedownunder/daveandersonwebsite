@@ -1148,15 +1148,29 @@ export default function AiNativePage() {
             </h2>
             <p className="mt-7 text-lg text-ink-soft leading-relaxed">
               Both are now countable. That is the part I would take to any team I
-              worked with next.
+              worked with next. If you want the argument rather than the
+              evidence, it is in{" "}
+              <Link
+                href="/six-months"
+                className="text-brass-dark hover:text-brass underline underline-offset-2"
+              >
+                You have six months
+              </Link>
+              .
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Link
-                href="/contact"
+                href="/six-months"
                 className="inline-flex items-center gap-2 bg-ink text-kraft hover:bg-brass hover:text-ink transition-colors font-medium px-6 py-3 rounded-full text-sm"
               >
-                Talk to me about this
+                Read the argument
                 <span aria-hidden>→</span>
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 border border-rule hover:border-brass hover:text-brass text-ink-soft transition-colors font-medium px-6 py-3 rounded-full text-sm"
+              >
+                Talk to me about this
               </Link>
               <Link
                 href="/speaking"
