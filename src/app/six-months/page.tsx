@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "You have six months",
   description:
     "Marketing efficiency measured at 41x — 1,313 conventional person-days delivered in 31.75. The argument, the arithmetic, and why agent sprawl is the next cloud bill.",
+  // This is the canonical home for the argument. /blog/you-have-six-months
+  // redirects here rather than serving a second copy.
+  alternates: { canonical: "/six-months" },
 };
 
 /**
