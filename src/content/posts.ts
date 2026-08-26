@@ -58,7 +58,7 @@ export const nativePosts: WPPost[] = [
 
 <p>One more figure, and it is the one I would put first if I were trying to convince a sceptic rather than sell a headline.</p>
 
-<p>Of the 275 commits my marketing team has made to production this year, 103 are mine. <strong>172 belong to the colleague who runs growth.</strong> He out-commits me by two thirds.</p>
+<p>Of the 275 commits my marketing team has made to production this year, 103 are mine. <strong>172 belong to Andrew Brown, who runs growth.</strong> He out-commits me by two thirds.</p>
 
 <p>I could have left that out. It is the most useful fact I have, because it kills the easiest objection to everything above: that this is one enthusiast with an expensive hobby, a CMO with a side project and a flattering spreadsheet. It is not. It is a way of working that transferred to the person sitting next to me, and he is better at it than I am.</p>
 

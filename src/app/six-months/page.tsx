@@ -314,7 +314,7 @@ export default function SixMonthsPage() {
                 172
               </span>
               <p className="mt-4 text-ink leading-snug">
-                The colleague who runs growth
+                Andrew Brown, who runs growth
               </p>
             </div>
             <div className="bg-paper px-8 py-9">

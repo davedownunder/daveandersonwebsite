@@ -821,7 +821,8 @@ export default function AiNativePage() {
             <span className="italic text-brass">The gaps are the roles.</span>
           </h2>
           <p className="mt-7 text-lg text-ink-soft leading-relaxed max-w-2xl">
-            Two of us, measured the same way, against the same evidence layer.
+            Andrew Brown, who runs growth, and me — measured the same way,
+            against the same evidence layer.
             Every cell is a read from a system of record in a working session. If
             you are trying to work out what an AI-native team actually looks like
             structurally, this is the diagram I would want to see — not a tool

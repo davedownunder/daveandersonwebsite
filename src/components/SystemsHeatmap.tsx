@@ -147,7 +147,7 @@ export default function SystemsHeatmap() {
               Me
             </span>
             <span className="font-mono text-[0.62rem] tracking-[0.16em] uppercase text-ink-muted text-center">
-              Colleague
+              Andrew
             </span>
             <span className="font-mono text-[0.62rem] tracking-[0.16em] uppercase text-ink-muted">
               Answers
@@ -161,7 +161,7 @@ export default function SystemsHeatmap() {
             >
               <span className="text-[0.9rem] text-ink">{r.system}</span>
               <Cell n={r.mine} who="me" system={r.system} />
-              <Cell n={r.theirs} who="colleague" system={r.system} />
+              <Cell n={r.theirs} who="Andrew" system={r.system} />
               <span className="text-[0.8rem] text-ink-muted leading-snug">
                 {r.answers}
               </span>
@@ -174,7 +174,7 @@ export default function SystemsHeatmap() {
         {[
           { n: shared, l: "shared", d: "The common spine. Both of us read these." },
           { n: mineOnly, l: "only me", d: "Buyer intent and narration." },
-          { n: theirsOnly, l: "only them", d: "Paid, CRM and outbound." },
+          { n: theirsOnly, l: "only Andrew", d: "Paid, CRM and outbound." },
         ].map((s) => (
           <div key={s.l} className="bg-paper px-6 py-5">
             <span className="font-serif text-3xl text-ink tabular-nums">
