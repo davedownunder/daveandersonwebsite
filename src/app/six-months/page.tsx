@@ -664,20 +664,34 @@ export default function SixMonthsPage() {
                 were not looking.
               </h2>
             </div>
-            <div className="flex flex-wrap gap-3">
-              <Link
-                href="/ai-native"
-                className="inline-flex items-center gap-2 bg-ink text-kraft hover:bg-brass hover:text-ink transition-colors font-medium px-6 py-3 rounded-full text-sm"
-              >
-                The full working record
-                <span aria-hidden>→</span>
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 border border-rule hover:border-brass hover:text-brass text-ink-soft transition-colors font-medium px-6 py-3 rounded-full text-sm"
-              >
-                Get in touch
-              </Link>
+            <div>
+              <p className="text-base text-ink-soft leading-relaxed max-w-md">
+                Two conversations I am always up for: how to rebuild a marketing
+                team around this, and how to get visibility into what your AI
+                and cloud spend is actually doing.
+              </p>
+              <div className="flex flex-wrap gap-3 mt-6">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 bg-ink text-kraft hover:bg-brass hover:text-ink transition-colors font-medium px-6 py-3 rounded-full text-sm"
+                >
+                  Talk to me about marketing
+                  <span aria-hidden>→</span>
+                </Link>
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 bg-ink text-kraft hover:bg-brass hover:text-ink transition-colors font-medium px-6 py-3 rounded-full text-sm"
+                >
+                  Talk to me about AI cost visibility
+                  <span aria-hidden>→</span>
+                </Link>
+                <Link
+                  href="/ai-native"
+                  className="inline-flex items-center gap-2 border border-rule hover:border-brass hover:text-brass text-ink-soft transition-colors font-medium px-6 py-3 rounded-full text-sm"
+                >
+                  The full working record
+                </Link>
+              </div>
             </div>
           </div>
         </div>
