@@ -44,7 +44,7 @@ export const nativePosts: WPPost[] = [
 
 <h2>The number</h2>
 
-<p>My team is five people. We have production access to our own website. Since January we have merged <strong>108 pull requests to production</strong> &mdash; from marketing, not engineering &mdash; across 249 live pages, with fourteen systems of record wired into the working session.</p>
+<p>My team is five people. We have production access to our own website. Since the site repository opened in June we have merged <strong>108 pull requests to production</strong> &mdash; from marketing, not engineering &mdash; across 249 live pages, with sixteen systems of record wired into the working session.</p>
 
 <p>I keep a ledger of the significant work, with the conventional headcount and duration I would have quoted after twenty years of running these functions, set against what it actually took. Six tracked projects. Conventionally: <strong>1,313 person-days</strong>. Actually spent: <strong>31.75</strong>.</p>
 

@@ -24,7 +24,7 @@ I want to be precise about what that means, because "AI made me faster" is the m
 
 ## The number
 
-My team is five people. We have production access to our own website. Since January we have merged 108 pull requests to production — from marketing, not engineering — across 249 live pages, with fourteen systems of record wired directly into the working session.
+My team is five people. We have production access to our own website. Since the site repository opened in June we have merged 108 pull requests to production — from marketing, not engineering — across 249 live pages, with sixteen systems of record wired directly into the working session.
 
 I keep a ledger of the big pieces of work, with the conventional headcount and duration I would have quoted for each one after twenty years of running these functions, set against what it actually took. Six tracked projects. Conventionally: 1,313 person-days. Actually spent: 31.75.
 
@@ -97,13 +97,13 @@ You have six months to find out where.
 | Claim | Source | Status |
 |---|---|---|
 | 108 merged pull requests to production | git history, PointFive site repo | Counted |
-| 249 live pages, 275 commits, 14 systems wired, 5 people | git history + session records | Counted |
+| 249 live pages, 275 commits, 16 systems of record wired, 5 people | git history + session records. Systems count is the union across two operators (12 reached by Dave, 4 only by the colleague) and is published as a coverage matrix on the site | Counted |
 | 275 commits split 172 Andrew Brown / 103 Dave | git history, by author | Counted |
 | 1,313 conventional person-days vs 31.75 actual | Compression ledger, `daveanderson.com.au/ai-native` | Conventional column is Dave's estimate and labelled as such; actual column is counted |
 | 41.4× / 4,035%; 20.7× at half the estimates | Arithmetic on the above | Derived — method published |
 | Event registrations +1,450%, all form submissions +382%, demo requests +167% | HubSpot, Q1 monthly average vs Apr–Jul monthly average | Counted |
 | Unique visitors +123%, search impressions +119% | GA4 + Search Console, January vs July | Counted |
-| 5,680 system-of-record calls, 18,995 actions | Session transcripts, **Dave's sessions only** — pulled from one laptop, so they are one operator's log and are labelled that way on the site. Excludes 3,858 browser-verification calls, which are checking not evidence | Counted, single-operator |
+| 2,445 system-of-record reads, 18,995 actions | Session transcripts, **Dave's sessions only** — pulled from one laptop, so they are one operator's log and are labelled that way on the site. Excludes 3,858 browser-verification calls, which are checking not evidence | Counted, single-operator |
 | "Close to a hundred agents" | **NEEDS SOURCE — see below** | Unverified |
 | 20-minute program vs 2–3 weeks / 5 people + an SME | **NEEDS SOURCE — see below** | Dave's account; not yet in the ledger |
 
