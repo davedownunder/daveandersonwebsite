@@ -18,6 +18,20 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Analytics
+
+Google Analytics is configured in `src/app/layout.tsx` with a hardcoded public
+measurement ID. Amplitude reads its browser API key from an environment
+variable — without it, no Amplitude tag renders:
+
+```bash
+# .env.local (gitignored), and Vercel > Project Settings > Environment Variables
+NEXT_PUBLIC_AMPLITUDE_API_KEY=your-amplitude-browser-api-key
+```
+
+`NEXT_PUBLIC_*` values are inlined at build time, so a change to this variable
+in Vercel only takes effect on the next deploy.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
