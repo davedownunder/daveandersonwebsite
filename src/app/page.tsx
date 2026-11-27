@@ -101,7 +101,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-14 items-center">
             <div className="md:col-span-7 order-2 md:order-1">
               <div className="flex flex-wrap items-center gap-3 mb-8">
-                <ShopTag>CMO · PointFive</ShopTag>
+                <ShopTag>CMO · BigPanda</ShopTag>
                 <ShopTag>Keynote Speaker</ShopTag>
                 <ShopTag>Podcaster</ShopTag>
               </div>
@@ -112,7 +112,7 @@ export default function Home() {
               </h1>
               <p className="mt-7 text-lg text-ink-soft leading-relaxed max-w-xl">
                 I&rsquo;m Dave Anderson &mdash; CMO at{" "}
-                <span className="text-ink font-medium">PointFive</span>, a{" "}
+                <span className="text-ink font-medium">BigPanda</span>, a{" "}
                 <a
                   href="https://www.saxton.com.au/speakers/dave-anderson"
                   target="_blank"
@@ -234,11 +234,11 @@ export default function Home() {
             <div className="md:col-span-8 space-y-4 text-lg text-ink-soft leading-relaxed">
               <p>
                 By day I run marketing at{" "}
-                <span className="text-ink font-medium">PointFive</span> &mdash; a
-                category-defining company at the crossroads of AI and cloud
-                cost. Before that: platform GTM at Contentsquare, AI
-                evangelist at DataRobot, and CMO at Dynatrace through the
-                NYSE IPO.
+                <span className="text-ink font-medium">BigPanda</span> &mdash; the
+                AIOps platform that oversees the most important IT estates on
+                the planet. Before that: CMO at PointFive, platform GTM at
+                Contentsquare, AI evangelist at DataRobot, and CMO at
+                Dynatrace through the NYSE IPO.
               </p>
               <p>
                 On stage that shows up as keynotes for CBA, NAB, Telstra,
@@ -473,7 +473,7 @@ export default function Home() {
               <p>
                 Email is the fastest way to reach me for keynote enquiries
                 anywhere in the world, podcast appearances, or
-                PointFive-related questions.
+                BigPanda-related questions.
               </p>
               <p className="text-base text-kraft/60">
                 For events in Australia and New Zealand, I&rsquo;m listed

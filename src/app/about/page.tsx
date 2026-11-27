@@ -7,16 +7,23 @@ import TickRule from "@/components/TickRule";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "CMO at PointFive (the AI Efficiency OS). VP Product Marketing at Contentsquare. VP Marketing & AI Evangelist at DataRobot. SVP Marketing / CMO at Dynatrace through the 2019 NYSE IPO. Australian, based in Boston.",
+    "CMO at BigPanda (the AIOps platform). CMO at PointFive (the AI Efficiency OS). VP Product Marketing at Contentsquare. VP Marketing & AI Evangelist at DataRobot. SVP Marketing / CMO at Dynatrace through the 2019 NYSE IPO. Australian, based in Boston.",
 };
 
 const arc = [
   {
     year: "Now",
-    range: "Dec 2025 — present · Boston, MA",
+    range: "Nov 2026 — present · Boston, MA",
+    company: "BigPanda",
+    role: "Chief Marketing Officer",
+    body: "Leading marketing at BigPanda — the AIOps platform that oversees the most important IT estates on the planet.",
+  },
+  {
+    year: "2025–2026",
+    range: "Dec 2025 — Aug 2026 · Boston, MA",
     company: "PointFive",
     role: "Chief Marketing Officer",
-    body: "Building the marketing function at PointFive — the AI Efficiency OS. Directed communications for the $60M Series B led by Accel, launched the platform and TokenShift at FinOps X, and rebuilt the brand and website (Astro, Vercel, GitHub) to +183% search impressions. Runs an AI-native team with Claude and Claude Code as production infrastructure.",
+    body: "Built the marketing function at PointFive — the AI Efficiency OS. Directed communications for the $60M Series B led by Accel, launched the platform and TokenShift at FinOps X, and rebuilt the brand and website (Astro, Vercel, GitHub) to +183% search impressions. Ran an AI-native team with Claude and Claude Code as production infrastructure.",
   },
   {
     year: "2022–2025",
@@ -102,7 +109,7 @@ export default function AboutPage() {
             <span className="italic text-brass">demo and understand deeply</span>.
           </>
         }
-        lede="I&rsquo;m Dave Anderson. Chief Marketing Officer at PointFive, the AI Efficiency OS. Saxton-listed keynote speaker. Host of Tech Seeking Human. Australian, based in Boston."
+        lede="I&rsquo;m Dave Anderson. Chief Marketing Officer at BigPanda, the AIOps platform. Saxton-listed keynote speaker. Host of Tech Seeking Human. Australian, based in Boston."
       />
 
       {/* Bio */}
@@ -133,9 +140,11 @@ export default function AboutPage() {
                 and evangelising enterprise AI at{" "}
                 <span className="text-ink font-medium">DataRobot</span>. Today
                 I&rsquo;m CMO at{" "}
-                <span className="text-ink font-medium">PointFive</span> —
-                where Claude and Claude Code are core production
-                infrastructure for an AI-native marketing team.
+                <span className="text-ink font-medium">BigPanda</span>, the
+                AIOps platform. Before that, at{" "}
+                <span className="text-ink font-medium">PointFive</span>, I
+                built an AI-native marketing team with Claude and Claude Code
+                as core production infrastructure.
               </p>
               <p>
                 I also host{" "}
@@ -231,7 +240,7 @@ export default function AboutPage() {
           <div>
             <p className="eyebrow" style={{ color: "#c7a35a" }}>Get in touch</p>
             <h2 className="font-serif text-3xl md:text-4xl font-light mt-3 leading-tight text-kraft max-w-2xl">
-              Speaking, podcasts, PointFive, or a cup of coffee in Boston?
+              Speaking, podcasts, BigPanda, or a cup of coffee in Boston?
             </h2>
           </div>
           <Link

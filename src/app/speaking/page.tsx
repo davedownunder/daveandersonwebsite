@@ -252,7 +252,7 @@ export default function SpeakingPage() {
                   Dave Anderson
                 </p>
                 <p className="text-kraft/60 text-sm leading-tight mt-0.5">
-                  CMO at PointFive · Saxton-listed speaker
+                  CMO at BigPanda · Saxton-listed speaker
                 </p>
               </div>
             </div>

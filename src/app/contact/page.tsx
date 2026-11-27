@@ -12,7 +12,7 @@ const routes = [
   {
     tag: "Worldwide",
     heading: "Email direct",
-    body: "Keynote enquiries anywhere outside Australia and New Zealand, podcast appearances, media requests, PointFive-related questions, or just to say hello.",
+    body: "Keynote enquiries anywhere outside Australia and New Zealand, podcast appearances, media requests, BigPanda-related questions, or just to say hello.",
     cta: { label: "daveando@gmail.com", href: "mailto:daveando@gmail.com", external: false },
     tone: "brass",
   },

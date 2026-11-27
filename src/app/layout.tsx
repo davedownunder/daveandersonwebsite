@@ -11,7 +11,7 @@ import Footer from "@/components/Footer";
 const GA_MEASUREMENT_ID = "G-EK3PC0JPXY";
 
 const DESCRIPTION =
-  "CMO at PointFive (the AI Efficiency OS), Saxton-listed keynote speaker, host of Tech Seeking Human. Australian, based in Boston.";
+  "CMO at BigPanda (the AIOps platform), Saxton-listed keynote speaker, host of Tech Seeking Human. Australian, based in Boston.";
 
 export const metadata: Metadata = {
   // Lets the icon and opengraph-image file conventions resolve to absolute
