@@ -5,7 +5,7 @@ import VideoLightbox from "@/components/VideoLightbox";
 export const metadata: Metadata = {
   title: "Music",
   description:
-    "Dave Anderson's music — two albums and a single. Stream These Lies That Divide Us, Wish It All Away and Left on the Line.",
+    "Dave Anderson's music — two albums and three singles. Stream Juliet, It's You, Left on the Line, These Lies That Divide Us and Wish It All Away.",
 };
 
 type Link = { label: string; href: string };
@@ -17,7 +17,9 @@ interface Release {
   meta: string;
   /** Spotify album ID — drives the embedded player. */
   spotifyId: string;
-  blurb: string;
+  blurb?: string;
+  /** Flags the newest release. */
+  isNew?: boolean;
   links: Link[];
 }
 
@@ -53,6 +55,22 @@ const albums: Release[] = [
 ];
 
 const singles: Release[] = [
+  {
+    title: "Juliet",
+    kind: "Single",
+    meta: "2026",
+    spotifyId: "7e3HCXaVfAGaObud37klsF",
+    isNew: true,
+    blurb: "Out now — released 26 November 2026.",
+    links: [{ label: "Spotify", href: "https://open.spotify.com/album/7e3HCXaVfAGaObud37klsF" }],
+  },
+  {
+    title: "It's You",
+    kind: "Single",
+    meta: "2025",
+    spotifyId: "2HH2YDNV4pzOqyDLcRfJqD",
+    links: [{ label: "Spotify", href: "https://open.spotify.com/album/2HH2YDNV4pzOqyDLcRfJqD" }],
+  },
   {
     title: "Left on the Line",
     kind: "Single",
@@ -114,10 +132,11 @@ function ReleaseCard({ r, playerHeight }: { r: Release; playerHeight: number }) 
       <SpotifyPlayer id={r.spotifyId} title={r.title} height={playerHeight} />
       <div className="mt-6">
         <p className="eyebrow eyebrow-verdigris">
+          {r.isNew && <span className="text-brass">New · </span>}
           {r.kind} · {r.meta}
         </p>
         <h3 className="font-serif text-3xl font-light mt-2 leading-tight">{r.title}</h3>
-        <p className="mt-3 text-ink-soft leading-relaxed">{r.blurb}</p>
+        {r.blurb && <p className="mt-3 text-ink-soft leading-relaxed">{r.blurb}</p>}
         <StreamLinks links={r.links} />
       </div>
     </div>
@@ -138,7 +157,8 @@ export default function MusicPage() {
         }
         lede={
           <>
-            Two albums and a single. Press play below, or{" "}
+            Two albums. Three singles. Newest is{" "}
+            <span className="text-ink">Juliet</span>, out now. Press play, or{" "}
             <a
               href={SPOTIFY_ARTIST}
               target="_blank"
@@ -168,7 +188,7 @@ export default function MusicPage() {
       <section className="border-b border-rule bg-kraft-soft">
         <div className="max-w-6xl mx-auto px-6 lg:px-8 py-20">
           <h2 className="eyebrow mb-10">Singles</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
             {singles.map((s) => (
               <ReleaseCard key={s.spotifyId} r={s} playerHeight={232} />
             ))}
